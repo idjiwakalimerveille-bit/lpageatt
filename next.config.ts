@@ -12,6 +12,12 @@ const nextConfig: NextConfig = {
       {
         hostname: "loremflickr.com",
       },
+      {
+        hostname: "ui-avatars.com",
+      },
+      {
+        hostname: "images.unsplash.com",
+      },
     ],
   },
 };
