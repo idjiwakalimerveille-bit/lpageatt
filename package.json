@@ -21,7 +21,7 @@
     "ai": "^4.3.5",
     "clsx": "^2.1.1",
     "copy-text-to-clipboard": "^3.2.0",
-    "framer-motion": "^12.30.0",
+    "framer-motion": "^12.31.0",
     "fslightbox-react": "^1.8.0",
     "lucide-react": "^0.563.0",
     "next": "15.2.6",
@@ -33,7 +33,7 @@
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.56.1",
     "sonner": "^2.0.3",
-    "tailwind-merge": "^3.2.0",
+    "tailwind-merge": "^3.4.0",
     "use-stick-to-bottom": "^1.1.0"
   },
   "devDependencies": {
